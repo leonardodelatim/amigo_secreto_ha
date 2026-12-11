@@ -1,0 +1,16 @@
+configuration:
+  intervalo_min_segundos:
+    name: Minimum pause between messages (seconds)
+    description: Results are sent one person at a time with a random pause, so WhatsApp does not treat it as spam.
+  intervalo_max_segundos:
+    name: Maximum pause between messages (seconds)
+    description: Longest random pause between two messages.
+  apagar_do_meu_whatsapp:
+    name: Delete results from my WhatsApp
+    description: After sending, deletes each message for you only (on the linked phone), so the organizer can't see who drew whom. Recipients keep their message.
+  esquecer_resultado_apos_envio:
+    name: Forget the result after sending
+    description: Once a person has received their message, the add-on deletes who they drew. More privacy, but that person's result can no longer be resent.
+  max_participantes:
+    name: Participant limit
+    description: Draws above this number are blocked. Many messages in a row can get the WhatsApp number banned; read the documentation before raising it.

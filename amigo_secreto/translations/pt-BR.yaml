@@ -1,0 +1,16 @@
+configuration:
+  intervalo_min_segundos:
+    name: Pausa mínima entre envios (segundos)
+    description: O resultado é enviado para uma pessoa por vez, com uma pausa aleatória entre elas, para o WhatsApp não tratar o envio como spam.
+  intervalo_max_segundos:
+    name: Pausa máxima entre envios (segundos)
+    description: Maior pausa aleatória entre um envio e o próximo.
+  apagar_do_meu_whatsapp:
+    name: Apagar os resultados do meu WhatsApp
+    description: Depois de enviar, apaga a mensagem só para você (no celular conectado), para quem organiza não ver quem tirou quem. Quem recebeu continua com a mensagem.
+  esquecer_resultado_apos_envio:
+    name: Esquecer o resultado após o envio
+    description: Depois que cada pessoa recebe, o add-on apaga quem ela tirou. Mais privacidade, mas não dá para reenviar o resultado de quem já recebeu.
+  max_participantes:
+    name: Limite de participantes
+    description: Acima deste número o sorteio fica bloqueado. Muitas mensagens seguidas podem levar o WhatsApp a bloquear o número; leia a documentação antes de aumentar.
